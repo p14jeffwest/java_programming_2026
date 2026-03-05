@@ -1,4 +1,4 @@
-package ch03;
+package ch04;
 
 public class ArrayTest {
     public static void main(String[] args) {

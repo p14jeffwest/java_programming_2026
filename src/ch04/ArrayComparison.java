@@ -1,4 +1,4 @@
-package ch03;
+package ch04;
 
 import java.util.Arrays; // Arrays 클래스 사용을 위해 import 필요
 
